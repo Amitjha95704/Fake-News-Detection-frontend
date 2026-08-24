@@ -134,7 +134,7 @@ const VerifyPage = () => {
 
     const fetchVerification = async () => {
       try {
-        const response = await axios.post('http://localhost:8080/api/v1/verify', {
+        const response = await axios.post('https://fake-news-detection-backend-2.onrender.com/api/v1/verify', {
           content: queryToVerify,
         });
         setResult(response.data);
